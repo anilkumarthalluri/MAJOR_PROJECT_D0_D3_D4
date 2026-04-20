@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Voice Navigation</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>AI Agents: Voice Navigation & Emission Reduction</h1>
+    </header>
+    <main>
+      <section class="controls">
+        <div>
+          <label>Origin (lat,lon)</label>
+          <input id="origin" placeholder="12.9716,77.5946" />
+        </div>
+        <div>
+          <label>Destination (lat,lon)</label>
+          <input id="destination" placeholder="12.9352,77.6245" />
+        </div>
+        <div>
+          <label>Preference</label>
+          <select id="preference">
+            <option value="eco">eco</option>
+            <option value="balanced">balanced</option>
+            <option value="fastest">fastest</option>
+          </select>
+        </div>
+        <div class="buttons">
+          <button id="routeBtn">Get Route</button>
+          <button id="voiceBtn">🎤 Voice</button>
+          <button id="wsBtn">Start Guidance</button>
+        </div>
+        <div id="stats"></div>
+      </section>
+
+      <section class="map-wrap">
+        <div id="map"></div>
+      </section>
+
+      <section>
+        <pre id="log"></pre>
+      </section>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="app.js"></script>
+  </body>
+  </html>
+
+
